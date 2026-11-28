@@ -1,4 +1,4 @@
-#include "MainWindow.hpp"
+#include "MainWindow.hh"
 
 int main(int argc, char *argv[])
 {
